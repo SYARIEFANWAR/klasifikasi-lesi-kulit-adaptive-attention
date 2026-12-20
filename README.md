@@ -2,7 +2,7 @@
 
 *Ablation study* untuk menguji apakah modul **Adaptive Attention** yang ditambahkan ke Lightweight CNN **MobileNetV3-Small** meningkatkan performa klasifikasi 7 kelas lesi kulit pada dataset **HAM10000**.
 
-**Penulis:** Syarief Choirul Anwar
+**Penulis:** [Syarief Choirul Anwar](https://github.com/SYARIEFANWAR) · [Keirio Omar Attallah](https://github.com/OmarAeternal)
 
 ---
 
@@ -115,5 +115,6 @@ Python · PyTorch · torchvision · MobileNetV3 · scikit-learn · SciPy · pand
 
 ## Penulis
 
-**Syarief Choirul Anwar**
-Program Studi Teknik Komputer, Fakultas Ilmu Komputer, Universitas Brawijaya
+- **Syarief Choirul Anwar** — [@SYARIEFANWAR](https://github.com/SYARIEFANWAR)  
+  Program Studi Teknik Komputer, Fakultas Ilmu Komputer, Universitas Brawijaya
+- **Keirio Omar Attallah** — [@OmarAeternal](https://github.com/OmarAeternal)
